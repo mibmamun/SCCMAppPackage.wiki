@@ -20,7 +20,7 @@ File or Folder name: Tableau 2021.3
 **Microsoft SQL Server Management Studio 18**
 Install: "SSMS-Setup-ENU 18.10.exe" /install /quiet /norestart
 Uninstall: "SSMS-Setup-ENU 18.10.exe" /iunistall /quiet /norestart
-Uninstall start in: \\ska-sccm-01\SCCMDeploymentPackage\Apps\Microsoft\Microsoft SQL Server Management Studio 18
+Uninstall start in: \\sccm-prd01\SCCMDeploymentPackage\Apps\Microsoft\Microsoft SQL Server Management Studio 18
 Detection Method:
 Setting Type:File System
 Type: Folder
