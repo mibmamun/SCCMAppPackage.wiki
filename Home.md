@@ -9,10 +9,7 @@ Setting Type: File System
 Type: File
 Path: %ProgramFiles%\Notepad++
 File or Folder name: notepad++.exe
-The file system setting must staisfy the following rile to indicate presence of this application:
-Property: Date Modified
-Operator: Equals
-Value: 05/24/2022 11:35:00 AM
+
 
 **GreenShot**
 Install: Greenshot-INSTALLER-1.2.10.6-RELEASE.exe /VERYSILENT /NORESTART
@@ -33,10 +30,7 @@ Type: File
 Path: %ProgramFiles%\KeePass Password Safe 2
 File or Folder name: KeePass.exe
 
-The file system setting must staisfy the following rile to indicate presence of this application:
-Property: Date Modified
-Operator: Equal
-Value: 05/24/2022 11:35:00 AM
+
 
 **Azure DevOps Integration Tool for Office**
 Install: azuredevops_inttooloffice2019_enu.exe /S
