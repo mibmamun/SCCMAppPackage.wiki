@@ -1,6 +1,16 @@
 Welcome to the SCCMAppPackage wiki!
 Template:
 
+**GreenShot**
+Install: Greenshot-INSTALLER-1.2.10.6-RELEASE.exe /VERYSILENT /NORESTART
+Uninstall: call "C:\Program Files\Greenshot\unins000.exe" /VERYSILENT /NORESTART
+Detection Method:
+Setting Type: Folder
+Type: File
+Path: %ProgramFiles%
+File or Folder name: Greenshot
+
+
 **KeePass**
 Install: KeePass-2.53.1-Setup.exe /verysilent /norestart
 Uninstall: "%ProgramFiles%\KeePass Password Safe 2\unins000.exe" /VERYSILENT /NORESTART
