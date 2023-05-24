@@ -8,6 +8,21 @@ Type:
 Path: 
 File or Folder name: 
 
+
+**Azure Storage Explorer**
+
+Install:StorageExplorer-windows-ia32.exe /VERYSILENT /NORESTART /ALLUSERS
+Detection Method:
+Setting Type: File System
+Type: file
+Path: %ProgramFiles(x86)%\Microsoft Azure Storage Explorer
+File or Folder name: StorageExplorer.exe
+
+The file system setting must staisfy the following rile to indicate presence of this application:
+Property: Date Modified
+Operator: Equal
+Value: 7/20/2021 11:11:12 PM
+
 **SQLDeveloper-21.4**
 Install: "InstallSQL.cmd"
 Uninstall: "Remove.cmd"
