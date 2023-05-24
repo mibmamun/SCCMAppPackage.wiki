@@ -1,5 +1,15 @@
 Welcome to the SCCMAppPackage wiki!
 
+**SQLDeveloper-21.4**
+Install: "InstallSQL.cmd"
+Uninstall: "Remove.cmd"
+Detection Method:
+Setting Type: File System
+Type: Folder
+Path: C:\Oracle
+File or Folder name: sqldeveloper-21.4.1.349.1822-x64
+
+
 Install: 
 Uninstall:
 Detection Method:
@@ -7,7 +17,6 @@ Setting Type:
 Type: 
 Path: 
 File or Folder name: 
-
 **Tableau Desktop:**
 Install: TableauDesktop-64bit-2021-3-3.exe /silent /norestart ACCEPTEULA=1 AUTOUPDATE=1 DESKTOPSHORTCUT=1
 Uninstall: TableauDesktop-64bit-2021-3-3.exe /uninstall /silent
