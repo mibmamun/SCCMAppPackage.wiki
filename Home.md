@@ -3,10 +3,20 @@ Template:
 Install: 
 Uninstall:
 Detection Method:
-Setting Type:
-Type: 
+Setting Type: File System
+Type: Folder
 Path: 
 File or Folder name: 
+
+**Azure DevOps Integration Tool for Office**
+Install: azuredevops_inttooloffice2019_enu.exe /S
+Uninstall:
+Detection Method:
+Setting Type: File System
+Type: Folder
+Path: %ProgramFiles%\Common Files\microsoft shared
+File or Folder name: Team Foundation Server
+
 
 
 **Azure Storage Explorer**
