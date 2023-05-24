@@ -1,6 +1,19 @@
 Welcome to the SCCMAppPackage wiki!
 Template:
 
+**Notepad++**
+Install: npp.8.5.3.Installer.x64.exe /S
+Uninstall: "%ProgramFiles%\Notepad++\uninstall.exe" /S
+Detection Method:
+Setting Type: File System
+Type: File
+Path: %ProgramFiles%\Notepad++
+File or Folder name: notepad++.exe
+The file system setting must staisfy the following rile to indicate presence of this application:
+Property: Date Modified
+Operator: Equals
+Value: 05/24/2022 11:35:00 AM
+
 **GreenShot**
 Install: Greenshot-INSTALLER-1.2.10.6-RELEASE.exe /VERYSILENT /NORESTART
 Uninstall: call "C:\Program Files\Greenshot\unins000.exe" /VERYSILENT /NORESTART
