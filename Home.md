@@ -1,12 +1,19 @@
 Welcome to the SCCMAppPackage wiki!
 Template:
-Install: 
-Uninstall:
+
+**KeePass**
+Install: KeePass-2.53.1-Setup.exe /verysilent /norestart
+Uninstall: "%ProgramFiles%\KeePass Password Safe 2\unins000.exe" /VERYSILENT /NORESTART
 Detection Method:
 Setting Type: File System
-Type: Folder
-Path: 
-File or Folder name: 
+Type: File
+Path: %ProgramFiles%\KeePass Password Safe 2
+File or Folder name: KeePass.exe
+
+The file system setting must staisfy the following rile to indicate presence of this application:
+Property: Date Modified
+Operator: Equal
+Value: 05/24/2022 11:35:00 AM
 
 **Azure DevOps Integration Tool for Office**
 Install: azuredevops_inttooloffice2019_enu.exe /S
