@@ -1,6 +1,15 @@
 Welcome to the SCCMAppPackage wiki!
 Template:
 
+**Power Automate**
+Install: Setup.Microsoft.PowerAutomate.exe -SILENT -Install -ACCEPTEULA
+Uninstall: Setup.Microsoft.PowerAutomate.exe -SILENT -uninstall
+Detection Method:
+Setting Type: File System
+Type: File
+Path: %ProgramFiles(x86)%\Power Automate Desktop
+File or Folder name:PAD.AutomationServer.exe
+
 **Notepad++**
 Install: npp.8.5.3.Installer.x64.exe /S
 Uninstall: "%ProgramFiles%\Notepad++\uninstall.exe" /S
